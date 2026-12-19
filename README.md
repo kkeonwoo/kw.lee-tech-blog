@@ -1,5 +1,7 @@
 # kw.lee 기술 블로그
 
+[운영 블로그](https://kwlee-tech-blog.vercel.app/)
+
 실무 경험과 학습 기록을 위한 Next.js App Router 프로젝트다. 현재는 한국어 기본 페이지까지 구현했다. Supabase 계정이나 환경 변수 없이 실행할 수 있다.
 
 ## 로컬 실행
